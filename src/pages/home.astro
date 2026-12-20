@@ -1,0 +1,114 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="A softer way back to yourself">
+  <div class="mx-auto max-w-[1280px] px-[5vw] font-[Arial,sans-serif] text-[#2d403a]">
+    <header class="flex h-[88px] items-center justify-between">
+      <a class="font-[Georgia,serif] text-[22px] tracking-[-.08em] text-[#334b42] no-underline" href="/">
+        A<span class="mx-0.5 font-[Arial,sans-serif] text-[12px] text-[#b17763]">F</span>W
+      </a>
+      <nav class="flex gap-[30px] max-[700px]:hidden">
+        <a class="text-[12px] text-[#75817b] no-underline" href="#approach">Approach</a>
+        <a class="text-[12px] text-[#75817b] no-underline" href="#about">About</a>
+        <a class="text-[12px] text-[#75817b] no-underline" href="#contact">Contact</a>
+      </nav>
+      <a class="inline-flex items-center gap-6 rounded-[4px] bg-[#334b42] px-[15px] py-[11px] text-[11px] text-[#f7f3ec] no-underline" href="#contact">Begin here</a>
+    </header>
+
+    <main>
+      <section class="grid min-h-[650px] grid-cols-2 items-center gap-[5vw] max-[700px]:grid-cols-1 max-[700px]:py-[70px]">
+        <div class="max-[700px]:row-start-2">
+          <p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#91958d]">Somatic therapy · online + in person</p>
+          <h1 class="m-0 mb-[35px] font-[Georgia,serif] text-[clamp(54px,7vw,100px)] font-normal leading-[.88] tracking-[-.06em]">A softer way<br /><em class="text-[#a36f5d]">back to yourself.</em></h1>
+          <p class="mb-8 max-w-[390px] text-[16px] leading-[1.65] text-[#68736d]">Support for the parts of you that have been carrying too much, for too long. We begin with what your body already knows.</p>
+          <a class="inline-flex items-center gap-6 rounded-[4px] bg-[#334b42] px-5 py-[17px] text-[12px] text-[#f7f3ec] no-underline" href="#contact">Explore working together <span class="text-[19px]">→</span></a>
+        </div>
+        <div class="relative isolate h-[min(39vw,440px)] min-h-[330px] min-w-[330px] w-[min(39vw,440px)] justify-self-center overflow-hidden rounded-[48%_52%_55%_45%] bg-[#d7b49f] max-[700px]:col-start-1 max-[700px]:row-start-1 max-[700px]:h-[80vw] max-[700px]:min-h-0 max-[700px]:min-w-0 max-[700px]:w-[80vw] max-[700px]:justify-self-start">
+          <div class="absolute left-[23%] top-[22%] h-[150px] w-[150px] rounded-full bg-[#ebd7bf]"></div>
+          <div class="absolute left-[-10%] top-[38%] h-[260px] w-[650px] rotate-[-22deg] rounded-[50%] border border-[#f7eadd80]"></div>
+          <div class="absolute left-[-2%] top-[45%] h-[210px] w-[560px] rotate-[-22deg] rounded-[50%] border border-[#f7eadd80]"></div>
+          <p class="absolute bottom-[55px] left-12 m-0 text-[10px] uppercase leading-[1.8] tracking-[.2em] text-white">come back<br />to your body</p>
+        </div>
+      </section>
+
+      <section class="my-10 grid items-center gap-10 rounded-[4px] bg-[#e6d5c8] px-[7%] py-[58px] md:grid-cols-[1fr_auto]" id="practice">
+        <div>
+          <p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#a87562]">A moment to arrive</p>
+          <h2 class="m-0 max-w-[450px] font-[Georgia,serif] text-[clamp(32px,4vw,52px)] font-normal leading-[1.02] tracking-[-.04em] text-[#334b42]">Let your breath make a little more room.</h2>
+          <p class="mt-5 max-w-[390px] leading-[1.65] text-[#68736d]">Follow the circle at your own pace. Inhale as it gently expands, then exhale as it returns.</p>
+          <div class="mt-7 flex flex-wrap items-center gap-4">
+            <button class="inline-flex items-center gap-4 rounded-[4px] border-0 bg-[#334b42] px-5 py-4 text-[12px] text-[#f7f3ec] transition hover:bg-[#415c51]" data-breath-toggle type="button">Begin breathing <span class="text-[17px]" data-breath-icon>→</span></button>
+            <span class="text-[11px] text-[#8b756b]" aria-live="polite" data-breath-status>Ready when you are</span>
+          </div>
+        </div>
+        <div class="relative flex h-[250px] w-[250px] items-center justify-center rounded-full border border-[#f7f3ec80] bg-[#d7b49f]" data-breath-visual>
+          <div class="absolute h-[116px] w-[116px] rounded-full bg-[#ebd7bf] shadow-[0_0_0_18px_#ebd7bf33] transition-transform duration-[4000ms] ease-in-out" data-breath-orb></div>
+          <span class="relative z-10 text-[10px] uppercase tracking-[.18em] text-white" data-breath-phase>Begin</span>
+        </div>
+      </section>
+
+      <section class="border-t border-[#d9d5cc] px-[15px] py-[110px] text-center" id="approach">
+        <p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#91958d]">A different pace</p>
+        <blockquote class="mx-auto mb-[35px] max-w-[780px] font-[Georgia,serif] text-[clamp(31px,4.4vw,56px)] font-normal leading-[1.08] tracking-[-.04em]">“Healing doesn’t ask you to become someone new. It asks for enough safety to meet who you already are.”</blockquote>
+        <div class="mx-auto h-px w-[45px] bg-[#b27863]"></div>
+        <p class="mt-[22px] text-[11px] text-[#92948c]">A body-aware approach to therapy</p>
+      </section>
+
+      <section class="grid grid-cols-3 gap-10 px-[2vw] pb-[120px] max-[700px]:grid-cols-1 max-[700px]:pb-[70px]">
+        <article class="border-t border-[#c9c8c0] pt-5"><span class="text-[10px] tracking-[.1em] text-[#a87562]">01</span><h2 class="mb-3 mt-[35px] font-[Georgia,serif] text-[31px] font-normal">Arrive</h2><p class="m-0 max-w-[260px] leading-[1.6] text-[#6d7770]">We slow down and notice what’s present, without forcing a story or a solution.</p></article>
+        <article class="border-t border-[#c9c8c0] pt-5"><span class="text-[10px] tracking-[.1em] text-[#a87562]">02</span><h2 class="mb-3 mt-[35px] font-[Georgia,serif] text-[31px] font-normal">Listen</h2><p class="m-0 max-w-[260px] leading-[1.6] text-[#6d7770]">We make room for sensation, emotion, and the wisdom that can surface between words.</p></article>
+        <article class="border-t border-[#c9c8c0] pt-5"><span class="text-[10px] tracking-[.1em] text-[#a87562]">03</span><h2 class="mb-3 mt-[35px] font-[Georgia,serif] text-[31px] font-normal">Integrate</h2><p class="m-0 max-w-[260px] leading-[1.6] text-[#6d7770]">We build small, repeatable ways to bring more choice and steadiness into daily life.</p></article>
+      </section>
+
+      <section class="mb-20 flex items-center justify-between bg-[#334b42] px-[7%] py-[60px] text-[#f7f3ec] max-[700px]:block" id="contact">
+        <div><p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#b8c2b8]">A first conversation</p><h2 class="m-0 font-[Georgia,serif] text-[40px] font-normal">There’s no right way to begin.</h2></div>
+        <a class="mt-0 inline-flex items-center gap-6 rounded-[4px] bg-[#d7b49f] px-5 py-[17px] text-[12px] text-[#334b42] no-underline max-[700px]:mt-[30px]" href="mailto:hello@example.com">Reach out <span class="text-[19px]">→</span></a>
+      </section>
+    </main>
+
+    <footer class="flex justify-between pb-7 text-[10px] uppercase tracking-[.08em] text-[#9a9d96] max-[700px]:block max-[700px]:leading-[2]">
+      <span>AFW · Awakening For Wholeness</span><span>Care that starts with listening.</span>
+    </footer>
+  </div>
+</Layout>
+
+<script>
+  const toggle = document.querySelector('[data-breath-toggle]');
+  const orb = document.querySelector('[data-breath-orb]');
+  const phase = document.querySelector('[data-breath-phase]');
+  const status = document.querySelector('[data-breath-status]');
+  const icon = document.querySelector('[data-breath-icon]');
+
+  if (toggle && orb && phase && status && icon) {
+    let running = false;
+    let timer;
+
+    const setPhase = (label, scale, duration) => {
+      orb.style.transitionDuration = `${duration}ms`;
+      orb.style.transform = `scale(${scale})`;
+      phase.textContent = label;
+    };
+
+    const breathe = () => {
+      if (!running) return;
+      setPhase('Inhale', 1.55, 4000);
+      timer = window.setTimeout(() => {
+        if (!running) return;
+        setPhase('Exhale', 1, 6000);
+        timer = window.setTimeout(breathe, 6000);
+      }, 4000);
+    };
+
+    toggle.addEventListener('click', () => {
+      running = !running;
+      window.clearTimeout(timer);
+      toggle.firstChild.textContent = running ? 'Pause breathing ' : 'Begin breathing ';
+      icon.textContent = running ? 'Ⅱ' : '→';
+      status.textContent = running ? 'Stay with the rhythm' : 'Paused';
+
+      if (running) breathe();
+      else setPhase('Paused', 1, 500);
+    });
+  }
+</script>
