@@ -1,0 +1,32 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Thank you for reaching out | Awakening For Wholeness">
+  <div class="flex min-h-screen flex-col bg-[#f3f2e7] px-[5vw] font-[Arial,sans-serif] text-[#3f5145]">
+    <header class="flex min-h-[96px] items-center border-b border-[#d8ddc7]">
+      <a class="flex flex-col gap-0.5 text-[#435846] no-underline" href="/" aria-label="Awakening For Wholeness home">
+        <span class="font-[Georgia,serif] text-[23px] leading-none tracking-[-.045em]">Awakening <i class="font-normal">for</i> Wholeness</span>
+        <span class="text-[9px] uppercase tracking-[.19em] text-[#7f8b75]">Somatic Experiencing practice</span>
+      </a>
+    </header>
+
+    <main class="mx-auto grid w-full max-w-[1080px] flex-1 items-center gap-12 py-20 md:grid-cols-[1fr_280px]">
+      <div>
+        <p class="mb-8 flex items-center gap-3 text-[10px] uppercase tracking-[.16em] text-[#71856d]"><span class="inline-block h-px w-7 bg-[#9c8f68]"></span>Message received</p>
+        <h1 class="mb-7 max-w-[680px] font-[Georgia,serif] text-[clamp(48px,7vw,82px)] font-normal leading-[1.04] tracking-[-.055em]">Thank you for <em class="text-[#7e966f]">reaching out.</em></h1>
+        <p class="mb-9 max-w-[440px] text-[17px] leading-[1.7] text-[#657561]">Your message has been sent. We’ll be in touch soon.</p>
+        <a class="inline-flex items-center gap-8 border-b border-[#435846] pb-2 text-[13px] text-[#435846] no-underline" href="/">Return to the home page <span aria-hidden="true" class="text-[18px]">↗</span></a>
+      </div>
+      <div aria-hidden="true" class="relative h-[230px] w-[280px] justify-self-center">
+        <div class="absolute bottom-6 left-1/2 h-[54px] w-[184px] -translate-x-1/2 rounded-[55%_45%_50%_50%] bg-[#65775f] shadow-[0_18px_12px_-10px_#5f755f80]"></div>
+        <div class="absolute bottom-[68px] left-1/2 h-[63px] w-[146px] -translate-x-1/2 rounded-[48%_52%_44%_56%] bg-[#8e9b78] shadow-[0_15px_10px_-10px_#5f755f80]"></div>
+        <div class="absolute bottom-[119px] left-1/2 h-[73px] w-[101px] -translate-x-1/2 rounded-[58%_42%_52%_48%] bg-[#9c8f68] shadow-[0_14px_10px_-9px_#5f755f80]"></div>
+      </div>
+    </main>
+
+    <footer class="flex justify-between gap-4 border-t border-[#d8ddc7] py-7 text-[10px] uppercase tracking-[.08em] text-[#98a38d] max-[700px]:flex-col">
+      <span>Awakening For Wholeness</span><span>Care that starts with listening.</span>
+    </footer>
+  </div>
+</Layout>
