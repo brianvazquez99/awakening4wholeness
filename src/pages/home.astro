@@ -3,26 +3,27 @@ import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout title="A softer way back to yourself">
-  <div class="min-h-screen bg-[#f3f2e7]  text-[#3f5145] mx-auto px-[5vw] font-[Arial,sans-serif]">
-    <header class="flex h-[88px] items-center justify-between">
-      <a class="font-[Georgia,serif] text-[22px] tracking-[-.08em] text-[#435846] no-underline" href="/">
-        A<span class="mx-0.5 font-[Arial,sans-serif] text-[12px] text-[#9c8f68]">F</span>W
+  <div class="min-h-screen bg-[#f3f2e7] text-[#3f5145] mx-auto px-[5vw] font-[Arial,sans-serif]">
+    <header class="flex min-h-[96px] items-center justify-between gap-6 border-b border-[#d8ddc7]">
+      <a class="flex flex-col gap-0.5 text-[#435846] no-underline" href="/" aria-label="Awakening For Wholeness home">
+        <span class="font-[Georgia,serif] text-[23px] leading-none tracking-[-.045em]">Awakening <i class="font-normal">for</i> Wholeness</span>
+        <span class="text-[9px] uppercase tracking-[.19em] text-[#7f8b75]">Somatic Experiencing practice</span>
       </a>
-      <nav class="flex gap-[30px] max-[700px]:hidden">
-        <a class="text-[12px] text-[#7f8b75] no-underline" href="#approach">Approach</a>
-        <a class="text-[12px] text-[#7f8b75] no-underline" href="#about">About</a>
-        <a class="text-[12px] text-[#7f8b75] no-underline" href="#contact">Contact</a>
+      <nav class="flex gap-7 max-[700px]:hidden" aria-label="Main navigation">
+        <a class="border-b border-transparent pb-1 text-[12px] text-[#647561] no-underline hover:border-[#8e9b78]" href="#approach">Approach</a>
+        <a class="border-b border-transparent pb-1 text-[12px] text-[#647561] no-underline hover:border-[#8e9b78]" href="#about">About</a>
+        <a class="border-b border-transparent pb-1 text-[12px] text-[#647561] no-underline hover:border-[#8e9b78]" href="#contact">Contact</a>
       </nav>
-      <a class="inline-flex items-center gap-6 rounded-[4px] bg-[#435846] px-[15px] py-[11px] text-[11px] text-[#fbfaf1] no-underline" href="#contact">Begin here</a>
+      <a class="whitespace-nowrap border-b border-[#435846] pb-1 text-[12px] text-[#435846] no-underline max-[700px]:hidden" href="#contact">Begin here ↗</a>
     </header>
 
     <main>
-      <section class="grid min-h-[650px] grid-cols-2 items-center gap-[5vw] max-[700px]:grid-cols-1 max-[700px]:py-[70px]">
+      <section class="grid min-h-[650px] grid-cols-2 items-center gap-[7vw] py-12 max-[700px]:grid-cols-1 max-[700px]:gap-8 max-[700px]:py-[70px]">
         <div class="max-[700px]:row-start-2">
-          <p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#9aa58c]">Somatic therapy in person</p>
-          <h1 class="m-0 mb-[35px] font-[Georgia,serif] text-[clamp(54px,7vw,100px)] font-normal leading-[.88] tracking-[-.06em]">A softer way<br /><em class="text-[#7e966f]">back to yourself.</em></h1>
+          <p class="mb-8 flex items-center gap-3 text-[10px] uppercase tracking-[.16em] text-[#71856d]"><span class="inline-block h-px w-7 bg-[#9c8f68]"></span>Somatic therapy in person</p>
+          <h1 class="m-0 mb-[35px] font-[Georgia,serif] text-[clamp(54px,6.8vw,96px)] font-normal leading-[.98] tracking-[-.055em]">A softer way<br /><em class="text-[#7e966f]">back to yourself.</em></h1>
           <p class="mb-8 max-w-[390px] text-[16px] leading-[1.65] text-[#6f7e6a]">Support for the parts of you that have been carrying too much, for too long. We begin with what your body already knows.</p>
-          <a class="inline-flex items-center gap-6 rounded-[4px] bg-[#435846] px-5 py-[17px] text-[12px] text-[#fbfaf1] no-underline" href="#contact">Explore working together <span class="text-[19px]">→</span></a>
+          <a class="inline-flex items-center gap-8 border-b border-[#435846] pb-2 text-[13px] text-[#435846] no-underline hover:gap-10" href="#contact">Explore working together <span aria-hidden="true" class="text-[18px]">↗</span></a>
         </div>
         <div class="relative isolate h-[min(39vw,440px)] min-h-[330px] min-w-[330px] w-[min(39vw,440px)] justify-self-center bg-transparent max-[700px]:col-start-1 max-[700px]:row-start-1 max-[700px]:h-[80vw] max-[700px]:min-h-0 max-[700px]:min-w-0 max-[700px]:w-[80vw] max-[700px]:justify-self-start">
           <div class="absolute left-[12%] top-[15%] h-[220px] w-[220px] rounded-full border border-[#dce1c580]"></div>
@@ -30,17 +31,17 @@ import Layout from "../layouts/Layout.astro";
           <div class="absolute bottom-[105px] left-1/2 h-[68px] w-[155px] -translate-x-1/2 rounded-[48%_52%_44%_56%] bg-[#8e9b78] shadow-[0_15px_10px_-10px_#5f755f80]"></div>
           <div class="absolute bottom-[158px] left-1/2 h-[78px] w-[108px] -translate-x-1/2 rounded-[58%_42%_52%_48%] bg-[#9c8f68] shadow-[0_14px_10px_-9px_#5f755f80]"></div>
           <div class="absolute bottom-[52px] left-1/2 h-px w-[235px] -translate-x-1/2 bg-[#dce1c580]"></div>
-          <p class="absolute bottom-0 left-1/2 m-0 w-full -translate-x-1/2 text-center text-[10px] uppercase leading-[1.8] tracking-[.2em] text-[#435846]">move gently<br />find your balance</p>
+          <p class="absolute bottom-0 left-1/2 m-0 w-full -translate-x-1/2 text-center font-[Georgia,serif] text-[14px] italic tracking-[.01em] text-[#647561]">a little room to settle</p>
         </div>
       </section>
 
-      <section class="my-10 grid items-center gap-10 rounded-[4px] bg-[#e4e5d1] px-[7%] py-[58px] md:grid-cols-[1fr_auto]" id="practice">
+      <section class="my-12 grid items-center gap-10 border-y border-[#d8ddc7] bg-[#e9ead9] px-[7%] py-[64px] md:grid-cols-[1fr_auto]" id="practice">
         <div>
           <p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#7e966f]">A moment to arrive</p>
-          <h2 class="m-0 max-w-[450px] font-[Georgia,serif] text-[clamp(32px,4vw,52px)] font-normal leading-[1.02] tracking-[-.04em] text-[#435846]">Let your breath make a little more room.</h2>
+          <h2 class="m-0 max-w-[450px] font-[Georgia,serif] text-[clamp(32px,4vw,52px)] font-normal leading-[1.12] tracking-[-.04em] text-[#435846]">Let your breath make a little more room.</h2>
           <p class="mt-5 max-w-[390px] leading-[1.65] text-[#6f7e6a]">Follow the circle at your own pace. Inhale as it gently expands, then exhale as it returns.</p>
           <div class="mt-7 flex flex-wrap items-center gap-4">
-            <button class="inline-flex items-center gap-4 rounded-[4px] border-0 bg-[#435846] px-5 py-4 text-[12px] text-[#fbfaf1] transition hover:bg-[#5f755f]" data-breath-toggle type="button">Begin breathing <span class="text-[17px]" data-breath-icon>→</span></button>
+            <button class="inline-flex items-center gap-4 border border-[#435846] bg-transparent px-5 py-3.5 text-[12px] text-[#435846] transition hover:bg-[#435846] hover:text-[#fbfaf1]" data-breath-toggle type="button">Begin breathing <span class="text-[17px]" data-breath-icon>→</span></button>
             <span class="text-[11px] text-[#7f8b75]" aria-live="polite" data-breath-status>Ready when you are</span>
           </div>
         </div>
@@ -50,21 +51,39 @@ import Layout from "../layouts/Layout.astro";
         </div>
       </section>
 
-      <section class="border-t border-[#d8ddc7] px-[15px] py-[110px] text-center" id="approach">
-        <p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#9aa58c]">A different pace</p>
-        <blockquote class="mx-auto mb-[35px] max-w-[780px] font-[Georgia,serif] text-[clamp(31px,4.4vw,56px)] font-normal leading-[1.08] tracking-[-.04em]">“Healing doesn’t ask you to become someone new. It asks for enough safety to meet who you already are.”</blockquote>
-        <div class="mx-auto h-px w-[45px] bg-[#9c8f68]"></div>
-        <p class="mt-[22px] text-[11px] text-[#98a38d]">A body-aware approach to therapy</p>
+      <section class="px-[15px] pb-[100px] pt-[95px]" id="approach">
+        <p class="mb-6 font-[Georgia,serif] text-[14px] italic text-[#7e966f]">01 / The approach</p>
+        <div class="grid gap-8 md:grid-cols-[1fr_1fr] md:gap-16">
+          <h2 class="m-0 max-w-[540px] font-[Georgia,serif] text-[clamp(38px,4.5vw,62px)] font-normal leading-[1.05] tracking-[-.04em]">What is Somatic Experiencing?</h2>
+          <div class="max-w-[520px] space-y-5 text-[16px] leading-[1.7] text-[#6f7e6a]">
+            <p class="m-0">Somatic Experiencing (SE) is a body oriented approach to working with stress and trauma. It pays attention to how our nervous system responds to difficult experiences, including patterns of feeling on edge, shut down, or disconnected.</p>
+            <p class="m-0">In a session, we may notice sensations, movement, emotions, and what helps you feel more settled. Rather than rushing into the hardest part of a story, we work in small, manageable steps and make room to pause.</p>
+            <a class="inline-block border-b border-[#9c8f68] pb-1 text-[13px] text-[#435846] no-underline" href="https://traumahealing.org/se-101/" target="_blank" rel="noopener noreferrer">Learn more from Somatic Experiencing International ↗</a>
+          </div>
+        </div>
       </section>
 
-      <section class="grid grid-cols-3 gap-10 px-[2vw] pb-[120px] max-[700px]:grid-cols-1 max-[700px]:pb-[70px]">
-        <article class="border-t border-[#d6ddc5] pt-5"><span class="text-[10px] tracking-[.1em] text-[#9c8f68]">01</span><h2 class="mb-3 mt-[35px] font-[Georgia,serif] text-[31px] font-normal">Arrive</h2><p class="m-0 max-w-[260px] leading-[1.6] text-[#78836d]">We slow down and notice what’s present, without forcing a story or a solution.</p></article>
-        <article class="border-t border-[#d6ddc5] pt-5"><span class="text-[10px] tracking-[.1em] text-[#9c8f68]">02</span><h2 class="mb-3 mt-[35px] font-[Georgia,serif] text-[31px] font-normal">Listen</h2><p class="m-0 max-w-[260px] leading-[1.6] text-[#78836d]">We make room for sensation, emotion, and the wisdom that can surface between words.</p></article>
-        <article class="border-t border-[#d6ddc5] pt-5"><span class="text-[10px] tracking-[.1em] text-[#9c8f68]">03</span><h2 class="mb-3 mt-[35px] font-[Georgia,serif] text-[31px] font-normal">Integrate</h2><p class="m-0 max-w-[260px] leading-[1.6] text-[#78836d]">We build small, repeatable ways to bring more choice and steadiness into daily life.</p></article>
+      <section class="px-[2vw] pb-[110px]" aria-labelledby="session-heading">
+        <p class="mb-4 font-[Georgia,serif] text-[14px] italic text-[#7e966f]">02 / What a session can look like</p>
+        <h2 class="mb-10 font-[Georgia,serif] text-[clamp(30px,3vw,42px)] font-normal tracking-[-.03em]" id="session-heading">A gentle, collaborative process</h2>
+        <div class="grid grid-cols-3 gap-10 max-[700px]:grid-cols-1">
+          <article class="border-t border-[#bfc9ae] pt-5"><span class="font-[Georgia,serif] text-[19px] italic text-[#9c8f68]">i.</span><h3 class="mb-3 mt-8 font-[Georgia,serif] text-[28px] font-normal">Find your footing</h3><p class="m-0 max-w-[280px] leading-[1.7] text-[#657561]">We begin with what feels supportive now: perhaps noticing the room, your feet on the floor, or a sense of ease somewhere in your body.</p></article>
+          <article class="border-t border-[#bfc9ae] pt-5 md:mt-8"><span class="font-[Georgia,serif] text-[19px] italic text-[#9c8f68]">ii.</span><h3 class="mb-3 mt-8 font-[Georgia,serif] text-[28px] font-normal">Notice together</h3><p class="m-0 max-w-[280px] leading-[1.7] text-[#657561]">With your consent, we may explore a small part of an experience and notice shifts in sensation, emotion, or movement. You can slow down or stop at any point.</p></article>
+          <article class="border-t border-[#bfc9ae] pt-5 md:mt-16"><span class="font-[Georgia,serif] text-[19px] italic text-[#9c8f68]">iii.</span><h3 class="mb-3 mt-8 font-[Georgia,serif] text-[28px] font-normal">Make space to settle</h3><p class="m-0 max-w-[280px] leading-[1.7] text-[#657561]">We take time to notice what changed and what helps you return to the present, carrying any useful observations into daily life.</p></article>
+        </div>
       </section>
 
-      <section class="mb-20 flex items-center justify-between bg-[#435846] px-[7%] py-[60px] text-[#fbfaf1] max-[700px]:block" id="contact">
-        <div><p class="mb-6 text-[10px] uppercase tracking-[.18em] text-[#c3cdaa]">A first conversation</p><h2 class="m-0 font-[Georgia,serif] text-[40px] font-normal">There’s no right way to begin.</h2></div>
+      <section class="mb-20 grid gap-8 border-t border-[#d8ddc7] px-[15px] py-[85px] md:grid-cols-[1fr_1fr] md:gap-16" id="about">
+        <div><p class="mb-6 font-[Georgia,serif] text-[14px] italic text-[#7e966f]">03 / About this work</p><h2 class="m-0 max-w-[480px] font-[Georgia,serif] text-[clamp(36px,4vw,54px)] font-normal leading-[1.12] tracking-[-.04em]">Your experience sets the pace.</h2></div>
+        <div class="max-w-[520px] space-y-5 text-[16px] leading-[1.7] text-[#6f7e6a]">
+          <p class="m-0">As a Somatic Experiencing practitioner, my role is to offer steady guidance and curiosity as we explore how stress shows up for you. We can talk, notice what is happening in the body, or pause and orient to the present. There is no single way a session has to unfold.</p>
+          <p class="m-0">You do not need to know the right words, remember every detail, or push past what feels manageable. We work together to find a pace that feels possible for you.</p>
+          <a class="inline-block border-b border-[#9c8f68] pb-1 text-[13px] text-[#435846] no-underline" href="#contact">Ask about working together →</a>
+        </div>
+      </section>
+
+      <section class="mb-20 flex items-center justify-between gap-8 bg-[#435846] px-[7%] py-[64px] text-[#fbfaf1] max-[700px]:block" id="contact">
+        <div><p class="mb-6 font-[Georgia,serif] text-[14px] italic text-[#c3cdaa]">A first conversation</p><h2 class="m-0 font-[Georgia,serif] text-[40px] font-normal leading-[1.13]">There’s no right way to begin.</h2></div>
         <a class="mt-0 inline-flex items-center gap-6 rounded-[4px] bg-[#c9b891] px-5 py-[17px] text-[12px] text-[#435846] no-underline max-[700px]:mt-[30px]" href="mailto:hello@example.com">Reach out <span class="text-[19px]">→</span></a>
       </section>
     </main>
